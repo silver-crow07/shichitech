@@ -36,12 +36,14 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2 group">
-            <div className="relative">
-              <div className="absolute inset-0 bg-[#00D9FF] rounded-lg blur-lg opacity-50 group-hover:opacity-75 transition-opacity"></div>
-              <div className="relative bg-gradient-to-br from-[#00D9FF] to-[#00F5C3] p-2 rounded-lg">
-                <Sparkles className="w-6 h-6 text-[#020617]" />
-              </div>
+          <Link to="/" className="flex items-center space-x-3 group">
+            <div className="relative flex items-center justify-center">
+              <div className="absolute inset-0 bg-[#00D9FF]/30 rounded-lg blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <img
+                src="/images/log.png"
+                alt="Shichi Tech Logo"
+                className="h-10 w-auto object-contain relative z-10 transition-transform duration-300 group-hover:scale-105"
+              />
             </div>
             <span className="text-xl font-bold bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
               Shichi Tech

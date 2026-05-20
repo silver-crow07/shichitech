@@ -1,0 +1,4 @@
+# This file ensures that the public folder is tracked by Git even if it is empty.
+# You can place your static assets (like images, SVGs, favicon.ico) in this directory.
+# For example, if you save an image as 'public/my-logo.png', you can use it in your code as:
+# <img src="/my-logo.png" />

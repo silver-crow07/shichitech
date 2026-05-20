@@ -39,12 +39,14 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Company Info */}
           <div className="space-y-6">
-            <Link to="/" className="flex items-center space-x-2 group">
-              <div className="relative">
-                <div className="absolute inset-0 bg-[#00D9FF] rounded-lg blur-lg opacity-50 group-hover:opacity-75 transition-opacity"></div>
-                <div className="relative bg-gradient-to-br from-[#00D9FF] to-[#00F5C3] p-2 rounded-lg">
-                  <Sparkles className="w-6 h-6 text-[#020617]" />
-                </div>
+            <Link to="/" className="flex items-center space-x-3 group">
+              <div className="relative flex items-center justify-center">
+                <div className="absolute inset-0 bg-[#00D9FF]/30 rounded-lg blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <img
+                  src="/images/log.png"
+                  alt="Shichi Tech Logo"
+                  className="h-10 w-auto object-contain relative z-10 transition-transform duration-300 group-hover:scale-105"
+                />
               </div>
               <span className="text-xl font-bold bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
                 Shichi Tech
@@ -130,19 +132,22 @@ export function Footer() {
               <div className="p-2 rounded-lg bg-[#071426] text-[#00D9FF]">
                 <Mail className="w-5 h-5" />
               </div>
-              <span>contact@shicitech.com</span>
+              <span>shichitech@gmail.com</span>
             </div>
             <div className="flex items-center space-x-3 text-[#94A3B8]">
               <div className="p-2 rounded-lg bg-[#071426] text-[#00D9FF]">
                 <Phone className="w-5 h-5" />
               </div>
-              <span>+1 (555) 123-4567</span>
+              <div className="flex flex-col">
+                <span>+91 9960277851</span>
+                <span>+91 9137502242</span>
+              </div>
             </div>
             <div className="flex items-center space-x-3 text-[#94A3B8]">
               <div className="p-2 rounded-lg bg-[#071426] text-[#00D9FF]">
                 <MapPin className="w-5 h-5" />
               </div>
-              <span>San Francisco, CA</span>
+              <span>Thane, Maharashtra, India</span>
             </div>
           </div>
         </div>

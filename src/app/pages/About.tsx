@@ -64,24 +64,28 @@ export function About() {
 
   const team = [
     {
-      name: "Alex Chen",
-      role: "CEO & Founder",
+      name: "Ganesh Budharapu",
+      role: "Co-Founder & CEO",
       bio: "Former Google AI researcher with 15+ years in automation",
+      image: "/images/ganesh.jpeg",
     },
     {
-      name: "Sarah Johnson",
-      role: "CTO",
+      name: "Shubham Chaudhary",
+      role: "Co-Founder & CTO",
       bio: "Ex-Tesla engineer specializing in scalable systems",
+      image: "/images/shubham.jpeg",
     },
     {
-      name: "Michael Rodriguez",
-      role: "Head of AI",
+      name: "Dipanshu Yadav",
+      role: "PR & Business Relations",
       bio: "PhD in Machine Learning from Stanford University",
+      image: "",
     },
     {
-      name: "Emily Watson",
-      role: "Head of Design",
+      name: "Hemant Sharma",
+      role: "Product Testing Associate",
       bio: "Award-winning designer from Apple and Airbnb",
+      image: "/images/hemant.jpeg",
     },
   ];
 
@@ -141,7 +145,7 @@ export function About() {
             </h1>
 
             <p className="text-xl text-[#94A3B8] leading-relaxed">
-              We're a team of innovators, engineers, and strategists dedicated to transforming 
+              We're a team of innovators, engineers, and strategists dedicated to transforming
               businesses through cutting-edge AI automation and intelligent systems.
             </p>
           </motion.div>
@@ -186,8 +190,8 @@ export function About() {
                 </div>
                 <h2 className="text-3xl font-bold text-[#F8FAFC] mb-4">Our Mission</h2>
                 <p className="text-lg text-[#94A3B8] leading-relaxed">
-                  To empower businesses worldwide with intelligent automation solutions that drive 
-                  growth, efficiency, and innovation. We believe every business deserves access to 
+                  To empower businesses worldwide with intelligent automation solutions that drive
+                  growth, efficiency, and innovation. We believe every business deserves access to
                   enterprise-grade AI technology that scales with their ambitions.
                 </p>
               </Card>
@@ -204,8 +208,8 @@ export function About() {
                 </div>
                 <h2 className="text-3xl font-bold text-[#F8FAFC] mb-4">Our Vision</h2>
                 <p className="text-lg text-[#94A3B8] leading-relaxed">
-                  To become the world's most trusted AI automation partner, revolutionizing how 
-                  businesses operate through intelligent, scalable, and ethical technology solutions. 
+                  To become the world's most trusted AI automation partner, revolutionizing how
+                  businesses operate through intelligent, scalable, and ethical technology solutions.
                   We envision a future where every business can leverage AI to reach its full potential.
                 </p>
               </Card>
@@ -400,7 +404,7 @@ export function About() {
             </p>
           </motion.div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
             {team.map((member, index) => (
               <motion.div
                 key={member.name}
@@ -410,9 +414,19 @@ export function About() {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
                 <Card className="group bg-[#071426]/50 backdrop-blur-sm border-[#00D9FF]/20 hover:border-[#00D9FF] transition-all duration-300 hover:shadow-[0_0_40px_rgba(0,217,255,0.3)] overflow-hidden">
-                  <div className="aspect-square bg-gradient-to-br from-[#00D9FF]/20 to-[#00F5C3]/20 flex items-center justify-center relative overflow-hidden">
-                    <div className="absolute inset-0 bg-[#020617]/50"></div>
-                    <Users className="w-16 h-16 text-[#00D9FF] relative z-10" />
+                  <div className="aspect-square bg-[#071426] flex items-center justify-center relative overflow-hidden">
+                    {member.image ? (
+                      <img
+                        src={member.image}
+                        alt={member.name}
+                        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                      />
+                    ) : (
+                      <div className="w-full h-full bg-gradient-to-br from-[#00D9FF]/20 to-[#00F5C3]/20 flex items-center justify-center relative">
+                        <div className="absolute inset-0 bg-[#020617]/50"></div>
+                        <Users className="w-16 h-16 text-[#00D9FF] relative z-10" />
+                      </div>
+                    )}
                   </div>
                   <div className="p-6">
                     <h3 className="text-xl font-bold text-[#F8FAFC] mb-1">{member.name}</h3>

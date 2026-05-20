@@ -1,0 +1,3 @@
+# Place all your project images in this folder.
+# For example, if you place 'hero.jpg' here, you can access it in your React components as:
+# <img src="/images/hero.jpg" />
