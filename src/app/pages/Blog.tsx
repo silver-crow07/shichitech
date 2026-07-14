@@ -87,7 +87,7 @@ export function Blog() {
   ];
 
   const recentPosts = [
-    { title: "Top 10 AI Tools fo8 },
+    { title: "Top 10 AI Tools for 2026" },
     { name: "Founder Insights", count: 3 },
     { name: "Engineering", count: 2 },
     { name: "Business Strategy", count: 2 },
