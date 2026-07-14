@@ -20,86 +20,66 @@ import { Card } from "../components/ui/card";
 
 export function CaseStudies() {
   const featuredCase = {
-    client: "TechStart Inc",
-    industry: "E-commerce",
-    description: "How we helped TechStart automate their entire sales process and achieve 250% revenue growth in 6 months.",
-    challenge: "Manual order processing was causing delays and losing customers to competitors.",
-    solution: "Implemented AI-powered automation for order processing, inventory management, and customer communication.",
+    client: "Be Our First Success Story",
+    industry: "Any Industry",
+    description: "We are just getting started, and we want to build our legacy with early adopters who share our vision. This could be your company.",
+    challenge: "Looking for partners who want to transform their business with cutting-edge automation at special launch pricing.",
+    solution: "Our experienced founders will work directly with you to design and implement a custom solution tailored to your unique needs.",
     results: [
-      { metric: "+250%", label: "Revenue Growth" },
-      { metric: "-80%", label: "Processing Time" },
-      { metric: "+180%", label: "Customer Satisfaction" },
-      { metric: "40hrs", label: "Saved Per Week" },
+      { metric: "TBD", label: "Your Growth Story" },
+      { metric: "Real", label: "Impact & Results" },
+      { metric: "Direct", label: "Team Access" },
+      { metric: "Flexible", label: "Pricing & Terms" },
     ],
     features: [
-      "Automated order processing system",
-      "AI-powered inventory prediction",
-      "WhatsApp business automation",
-      "Real-time analytics dashboard",
-      "CRM integration",
+      "Custom solution architecture",
+      "Direct access to founders",
+      "Flexible timeline and scope",
+      "Dedicated implementation team",
+      "Long-term partnership mindset",
     ],
     icon: ShoppingCart,
   };
 
   const caseStudies = [
     {
-      client: "HealthCare Plus",
-      industry: "Healthcare",
-      icon: Heart,
-      description: "Revolutionized patient management and reduced administrative overhead by 70%.",
-      metrics: [
-        { value: "-70%", label: "Admin Time" },
-        { value: "+150%", label: "Patient Capacity" },
-      ],
-    },
-    {
-      client: "FinancePro",
-      industry: "Finance",
-      icon: DollarSign,
-      description: "Automated lead generation and increased conversions by 180%.",
-      metrics: [
-        { value: "+180%", label: "Lead Generation" },
-        { value: "+95%", label: "Conversion Rate" },
-      ],
-    },
-    {
-      client: "EduLearn Platform",
-      industry: "Education",
-      icon: GraduationCap,
-      description: "Built a scalable learning management system serving 50,000+ students.",
-      metrics: [
-        { value: "50k+", label: "Active Users" },
-        { value: "+200%", label: "Engagement" },
-      ],
-    },
-    {
-      client: "PropTech Solutions",
-      industry: "Real Estate",
-      icon: Home,
-      description: "Created an AI-powered property matching system that increased sales by 120%.",
-      metrics: [
-        { value: "+120%", label: "Sales Growth" },
-        { value: "-60%", label: "Time to Close" },
-      ],
-    },
-    {
-      client: "RetailMax",
-      industry: "Retail",
+      client: "Early Adopter Opportunity",
+      industry: "E-commerce & Retail",
       icon: ShoppingCart,
-      description: "Implemented omnichannel automation connecting online and offline operations.",
+      description: "Launch your automation journey with our founders. Special pilot pricing for the first 3 projects.",
       metrics: [
-        { value: "+300%", label: "Online Sales" },
-        { value: "99.9%", label: "Uptime" },
+        { value: "Custom", label: "Pricing" },
+        { value: "Direct", label: "Founder Access" },
       ],
     },
     {
-      client: "ConsultCorp",
-      industry: "Consulting",
-      icon: Users,
-      description: "Developed custom CRM and project management system for enterprise consulting.",
+      client: "Partnership Program",
+      industry: "All Industries",
+      icon: Heart,
+      description: "Become part of our founding client network. Build together as we scale.",
       metrics: [
-        { value: "+85%", label: "Productivity" },
-        { value: "$2M+", label: "Revenue Impact" },
+        { value: "Collaborative", label: "Approach" },
+        { value: "Mutual", label: "Success" },
+      ],
+    },
+    {
+      client: "Innovation Labs",
+      industry: "Technology & Startups",
+      icon: Code,
+      description: "Work with our team on cutting-edge solutions. Shape the future of automation.",
+      metrics: [
+        { value: "Innovative", label: "Solutions" },
+        { value: "Forward", label: "Thinking" },
+      ],
+    },
+    {
+      client: "Custom Solutions",
+      industry: "Enterprise & Finance",
+      icon: Building,
+      description: "Tailored automation built specifically for your business needs.",
+      metrics: [
+        { value: "Dedicated", label: "Team" },
+        { value: "Long-term", label: "Partnership" },
       ],
     },
   ];

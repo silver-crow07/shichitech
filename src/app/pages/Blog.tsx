@@ -20,69 +20,60 @@ import { Input } from "../components/ui/input";
 
 export function Blog() {
   const featuredPost = {
-    title: "The Future of AI Automation in Business: 2024 Trends",
-    excerpt: "Discover the latest AI automation trends transforming how businesses operate, from intelligent process automation to predictive analytics.",
-    category: "AI & Automation",
-    author: "Alex Chen",
-    date: "May 15, 2024",
-    readTime: "8 min read",
-    image: "ai automation trends",
+    title: "Why We Started Shichi Tech: Our Founding Story",
+    excerpt: "Two technologists from Google and Tesla decided to build something new. Here is why we created Shichi Tech and what we are building.",
+    category: "Founder Story",
+    author: "Ganesh Budharapu & Shubham Chaudhary",
+    date: "May 2026",
+    readTime: "10 min read",
+    image: "founding story",
   };
 
   const blogPosts = [
     {
-      title: "How to Choose the Right CRM System for Your Business",
-      excerpt: "A comprehensive guide to selecting a CRM that aligns with your business goals and scales with growth.",
-      category: "CRM Systems",
-      author: "Sarah Johnson",
-      date: "May 12, 2024",
-      readTime: "6 min read",
-      icon: LayoutDashboard,
-    },
-    {
-      title: "WhatsApp Business Automation: Complete Guide",
-      excerpt: "Learn how to automate customer communication and boost engagement using WhatsApp Business API.",
-      category: "Automation",
-      author: "Michael Rodriguez",
-      date: "May 10, 2024",
+      title: "The Automation Mindset: Lessons from Building at Scale",
+      excerpt: "What we learned building systems at Google and Tesla, and how we are applying those lessons to Shichi Tech.",
+      category: "Founder Insights",
+      author: "Shubham Chaudhary",
+      date: "May 2026",
       readTime: "7 min read",
-      icon: Bot,
-    },
-    {
-      title: "Building Scalable Web Applications: Best Practices",
-      excerpt: "Essential practices for developing web applications that can handle growth and maintain performance.",
-      category: "Development",
-      author: "Emily Watson",
-      date: "May 8, 2024",
-      readTime: "10 min read",
       icon: Code,
     },
     {
-      title: "ROI of Business Automation: Case Studies",
-      excerpt: "Real-world examples showing how businesses achieved 200%+ ROI with intelligent automation.",
-      category: "Case Studies",
-      author: "Alex Chen",
-      date: "May 5, 2024",
-      readTime: "9 min read",
+      title: "Why Every Growing Business Needs Automation",
+      excerpt: "You cannot scale without automation. Here is how to think about automation as a strategic business tool.",
+      category: "Business Strategy",
+      author: "Ganesh Budharapu",
+      date: "May 2026",
+      readTime: "6 min read",
       icon: TrendingUp,
     },
     {
-      title: "AI-Powered Dashboards: Data Visualization Trends",
-      excerpt: "How AI is revolutionizing business intelligence and data visualization for better decision-making.",
-      category: "Analytics",
-      author: "Sarah Johnson",
-      date: "May 3, 2024",
-      readTime: "6 min read",
-      icon: LayoutDashboard,
+      title: "From Founder to Scale: Our Journey Begins",
+      excerpt: "Why we left our previous roles to start Shichi Tech and what we believe is broken in the automation industry.",
+      category: "Founder Story",
+      author: "Ganesh & Shubham",
+      date: "May 2026",
+      readTime: "9 min read",
+      icon: Sparkles,
     },
     {
-      title: "No-Code vs Custom Development: Which is Right?",
-      excerpt: "Compare no-code platforms with custom development to make informed decisions for your project.",
-      category: "Development",
-      author: "Michael Rodriguez",
-      date: "May 1, 2024",
+      title: "Technology Choices: Building Shichi Tech from Day One",
+      excerpt: "The tech stack we chose and why. Lessons learned and decisions we made for long-term scalability.",
+      category: "Engineering",
+      author: "Shubham Chaudhary",
+      date: "May 2026",
       readTime: "8 min read",
       icon: Code,
+    },
+    {
+      title: "Listening to Our First Customers",
+      excerpt: "What we learned from our early adopters and how it is shaping our product roadmap.",
+      category: "Customer Stories",
+      author: "Ganesh Budharapu",
+      date: "May 2026",
+      readTime: "5 min read",
+      icon: Users,
     },
   ];
 
@@ -96,19 +87,18 @@ export function Blog() {
   ];
 
   const recentPosts = [
-    { title: "Top 10 AI Tools for Business in 2024", date: "May 14, 2024" },
-    { title: "Implementing ChatGPT in Your Business", date: "May 11, 2024" },
-    { title: "E-commerce Automation Success Stories", date: "May 9, 2024" },
-  ];
-
-  return (
+    { title: "Top 10 AI Tools fo8 },
+    { name: "Founder Insights", count: 3 },
+    { name: "Engineering", count: 2 },
+    { name: "Business Strategy", count: 2 },
+    { name: "Customer Stories", count: 1
     <div className="relative overflow-hidden">
       {/* Grid Background */}
       <div className="fixed inset-0 pointer-events-none opacity-20">
         <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `linear-gradient(#00D9FF 1px, transparent 1px), linear-gradient(90deg, #00D9FF 1px, transparent 1px)`,
+          clasWhy We Started Shichi Tech", date: "May 2026" },
+    { title: "Building for Scale from Day One", date: "May 2026" },
+    { title: "Our Vision for AI Automation", date: "May 2026px), linear-gradient(90deg, #00D9FF 1px, transparent 1px)`,
             backgroundSize: "50px 50px",
           }}
         ></div>

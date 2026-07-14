@@ -22,63 +22,51 @@ export function Contact() {
     {
       icon: Mail,
       title: "Email Us",
-      value: "contact@shicitech.com",
-      description: "We'll respond within 24 hours",
-      link: "mailto:contact@shicitech.com",
-    },
-    {
-      icon: Phone,
-      title: "Call Us",
-      value: "+1 (555) 123-4567",
-      description: "Mon-Fri from 9am to 6pm PST",
-      link: "tel:+15551234567",
+      value: "shichitech@gmail.com",
+      description: "We respond within 24 hours",
+      link: "mailto:shichitech@gmail.com",
     },
     {
       icon: MessageSquare,
       title: "WhatsApp",
-      value: "+1 (555) 123-4567",
-      description: "Message us anytime",
-      link: "https://wa.me/15551234567",
+      value: "Coming Soon",
+      description: "Direct contact with the team",
+      link: "#",
+    },
+    {
+      icon: Phone,
+      title: "Schedule a Call",
+      value: "Book a Slot",
+      description: "Direct conversation with founders",
+      link: "#",
     },
   ];
 
   const offices = [
     {
-      city: "San Francisco",
-      address: "123 Market Street, Suite 500",
-      country: "United States",
+      city: "India",
+      address: "Headquarter - New Delhi Region",
+      country: "India",
       isHQ: true,
-    },
-    {
-      city: "London",
-      address: "45 Tech Avenue",
-      country: "United Kingdom",
-      isHQ: false,
-    },
-    {
-      city: "Singapore",
-      address: "78 Innovation Hub",
-      country: "Singapore",
-      isHQ: false,
     },
   ];
 
   const faqs = [
     {
-      question: "How long does a typical project take?",
-      answer: "Project timelines vary based on complexity, but most automation projects are completed within 4-8 weeks. We provide detailed timelines during the consultation phase.",
+      question: "How do I get started with Shichi Tech?",
+      answer: "Simply reach out via email or WhatsApp. We are responsive and ready to discuss your project. For serious partnerships, we can schedule a direct call with our founders.",
     },
     {
-      question: "What's the cost of your services?",
-      answer: "Our pricing is customized based on your specific needs and project scope. We offer flexible packages starting from $5,000. Schedule a free consultation to get a detailed quote.",
+      question: "What are your pricing models?",
+      answer: "We offer flexible, project-based pricing customized to your needs. Early adopters get special founding pricing. Reach out to discuss your budget and scope.",
     },
     {
-      question: "Do you offer ongoing support?",
-      answer: "Yes! We provide 24/7 support and maintenance packages to ensure your systems run smoothly. Support is included for the first 30 days, with optional extended plans available.",
+      question: "Are you taking on new projects?",
+      answer: "Yes! We are actively seeking partnerships with visionary businesses. We are selective about early clients to ensure mutual success.",
     },
     {
-      question: "Can you work with our existing systems?",
-      answer: "Absolutely! We specialize in seamless integrations with existing tools and platforms. Our solutions are designed to enhance, not replace, your current infrastructure.",
+      question: "What is the typical project timeline?",
+      answer: "Timelines depend on complexity, but we aim for rapid delivery. We discuss this during the consultation phase based on your specific needs.",
     },
   ];
 

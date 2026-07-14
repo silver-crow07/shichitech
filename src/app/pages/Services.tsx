@@ -189,8 +189,8 @@ export function Services() {
             </h1>
 
             <p className="text-xl text-[#94A3B8] mb-8 max-w-3xl mx-auto leading-relaxed">
-              From AI automation to custom development, we deliver cutting-edge technology 
-              solutions that drive growth and efficiency.
+              We are a new company with deep expertise. As an early-stage founder ourselves, we understand your challenges. 
+              Flexible pricing and dedicated support for early adopters.
             </p>
 
             <Link to="/contact">

@@ -24,10 +24,10 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "..
 
 export function Home() {
   const stats = [
-    { value: "500+", label: "Projects Completed" },
-    { value: "98%", label: "Client Satisfaction" },
-    { value: "200+", label: "Happy Clients" },
-    { value: "24/7", label: "Support Available" },
+    { value: "Launched", label: "May 2026" },
+    { value: "4+", label: "Expert Team" },
+    { value: "30+yrs", label: "Combined Experience" },
+    { value: "100%", label: "Commitment" },
   ];
 
   const services = [
@@ -95,66 +95,66 @@ export function Home() {
 
   const caseStudies = [
     {
-      client: "TechStart Inc",
-      industry: "E-commerce",
-      result: "+250% Revenue Growth",
-      image: "ecommerce automation",
+      client: "Seeking Early Adopters",
+      industry: "All Industries Welcome",
+      result: "Pilot Pricing Available",
+      image: "partnership opportunity",
     },
     {
-      client: "HealthCare Plus",
-      industry: "Healthcare",
-      result: "-70% Admin Time",
-      image: "healthcare dashboard",
+      client: "Innovation Partners",
+      industry: "Co-create Solutions",
+      result: "Special Launch Rates",
+      image: "startup partnership",
     },
     {
-      client: "FinancePro",
-      industry: "Finance",
-      result: "+180% Lead Generation",
-      image: "finance automation",
+      client: "Your Success Story",
+      industry: "Be Our First Case",
+      result: "Dedicated Team Support",
+      image: "your business here",
     },
   ];
 
   const testimonials = [
     {
-      name: "Sarah Johnson",
-      company: "CEO, TechStart Inc",
-      text: "Shichi Tech transformed our business operations. Their AI automation solutions increased our productivity by 300%.",
+      name: "Ganesh Budharapu",
+      company: "Co-Founder & CEO",
+      text: "We founded Shichi Tech to solve real business problems with AI. We are passionate about building solutions that create lasting impact.",
       rating: 5,
     },
     {
-      name: "Michael Chen",
-      company: "CTO, DataFlow Systems",
-      text: "The custom CRM they built has revolutionized how we manage customer relationships. Absolutely phenomenal work!",
+      name: "Shubham Chaudhary",
+      company: "Co-Founder & CTO",
+      text: "Having worked at Tesla and other leading companies, we know what excellence looks like. We are building it into Shichi Tech.",
       rating: 5,
     },
     {
-      name: "Emma Williams",
-      company: "Founder, GrowthLab",
-      text: "Working with Shichi Tech was seamless. They delivered beyond expectations and continue to provide excellent support.",
+      name: "Our Mission",
+      company: "Empower Every Business",
+      text: "We believe every company deserves access to enterprise-grade AI. We are committed to making that happen.",
       rating: 5,
     },
   ];
 
   const faqs = [
     {
-      question: "What makes Shichi Tech different from other automation companies?",
-      answer: "We combine cutting-edge AI technology with deep industry expertise to deliver truly customized solutions. Our focus is on measurable ROI and long-term partnerships.",
+      question: "Shichi Tech is brand new - why should I trust you?",
+      answer: "Our founders bring 30+ years of combined experience from Google, Tesla, and leading companies. We are not new to technology - we are new as a company.",
     },
     {
-      question: "How long does a typical project take?",
-      answer: "Project timelines vary based on complexity, but most automation projects are completed within 4-8 weeks. We provide detailed timelines during the consultation phase.",
+      question: "How is pricing structured for startups like yours?",
+      answer: "We offer flexible, customized pricing for early adopters. Many startups work with us on special pilot rates because we value long-term partnerships.",
     },
     {
-      question: "Do you provide ongoing support after launch?",
-      answer: "Absolutely! We offer 24/7 support and maintenance packages to ensure your systems run smoothly. We're committed to your long-term success.",
+      question: "What kind of support do you provide?",
+      answer: "As a new company, we are deeply invested in our early clients. You get dedicated support, direct access to founders, and flexible timelines.",
     },
     {
-      question: "Can you integrate with our existing systems?",
-      answer: "Yes, we specialize in seamless integrations with existing tools and platforms. Our solutions are designed to enhance, not replace, your current infrastructure.",
+      question: "Do you work with businesses our size?",
+      answer: "Yes! We work with companies of all sizes. Being new, we are especially excited about partnering with fellow startup-stage businesses.",
     },
     {
-      question: "What industries do you serve?",
-      answer: "We work with businesses across all industries including e-commerce, healthcare, finance, real estate, education, and more. Our solutions are fully customizable.",
+      question: "What makes Shichi Tech different?",
+      answer: "We combine Silicon Valley expertise with a startup mentality - lean, fast, and obsessed with results. We are building a company we would want to work with.",
     },
   ];
 

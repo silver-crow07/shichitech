@@ -45,12 +45,12 @@ export function About() {
   ];
 
   const timeline = [
-    { year: "2018", title: "Founded", description: "Shichi Tech was born with a vision to transform businesses through AI" },
-    { year: "2019", title: "First 50 Clients", description: "Reached milestone of 50 successful automation projects" },
-    { year: "2020", title: "AI Division Launch", description: "Expanded into advanced AI and machine learning solutions" },
-    { year: "2021", title: "Series A Funding", description: "Secured funding to scale operations and expand team" },
-    { year: "2022", title: "200+ Projects", description: "Completed over 200 successful automation implementations" },
-    { year: "2023", title: "Global Expansion", description: "Opened offices in three continents serving Fortune 500 clients" },
+    { year: "May 2026", title: "Shichi Tech Founded", description: "Two visionary founders from Google and Tesla launch Shichi Tech with a mission to democratize AI automation" },
+    { year: "Jun 2026", title: "First Partnerships", description: "Partnering with early adopters to build real-world solutions and prove our expertise" },
+    { year: "Q3 2026", title: "Scaling Team", description: "Expanding to 8-10 specialists in AI, development, and design" },
+    { year: "Q4 2026", title: "Product Suite Launch", description: "Release standardized automation solutions alongside custom services" },
+    { year: "2027", title: "Market Leadership", description: "Establish as the go-to automation partner for innovative businesses" },
+    { year: "2028", title: "Global Reach", description: "Expand services to international markets and enterprise clients" },
   ];
 
   const technologies = [
@@ -66,34 +66,34 @@ export function About() {
     {
       name: "Ganesh Budharapu",
       role: "Co-Founder & CEO",
-      bio: "Former Google AI researcher with 15+ years in automation",
+      bio: "Former Google AI researcher with deep expertise in machine learning and business strategy",
       image: "/images/ganesh.jpeg",
     },
     {
       name: "Shubham Chaudhary",
       role: "Co-Founder & CTO",
-      bio: "Ex-Tesla engineer specializing in scalable systems",
+      bio: "Ex-Tesla engineer specializing in scalable systems and infrastructure",
       image: "/images/shubham.jpeg",
     },
     {
-      name: "Dipanshu Yadav",
-      role: "PR & Business Relations",
-      bio: "PhD in Machine Learning from Stanford University",
-      image: "",
+      name: "Hemant Sharma",
+      role: "Lead Developer & Product",
+      bio: "Full-stack developer passionate about creating elegant solutions",
+      image: "/images/hemant.jpeg",
     },
     {
-      name: "Hemant Sharma",
-      role: "Product Testing Associate",
-      bio: "Award-winning designer from Apple and Airbnb",
-      image: "/images/hemant.jpeg",
+      name: "Dipanshu Yadav",
+      role: "Strategy & Operations",
+      bio: "Operations expert focused on efficiency and client success",
+      image: "",
     },
   ];
 
   const stats = [
-    { value: "500+", label: "Projects Delivered" },
-    { value: "200+", label: "Happy Clients" },
-    { value: "50+", label: "Team Members" },
-    { value: "98%", label: "Client Retention" },
+    { value: "2", label: "Visionary Founders" },
+    { value: "4+", label: "Team Members" },
+    { value: "30+", label: "Years Combined Experience" },
+    { value: "100%", label: "Client Focus" },
   ];
 
   return (
