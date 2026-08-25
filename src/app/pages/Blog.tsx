@@ -70,10 +70,10 @@ export function Blog() {
       icon: Code,
     },
     {
-      title: "Listening to Our First Customers",
-      excerpt: "What we learned from our early adopters and how it is shaping our product roadmap.",
-      category: "Customer Stories",
-      author: "Ganesh Budharapu",
+      title: "What Working With Us Looks Like",
+      excerpt: "From the first conversation to launch and support, here is how we partner with businesses on technology projects.",
+      category: "Way of Working",
+      author: "Hemant Sharma",
       date: "May 2026",
       readTime: "5 min read",
       icon: Users,
@@ -81,18 +81,18 @@ export function Blog() {
   ];
 
   const categories = [
-    { name: "All Posts", count: 48 },
-    { name: "AI & Automation", count: 15 },
-    { name: "Development", count: 12 },
-    { name: "CRM Systems", count: 8 },
-    { name: "Case Studies", count: 7 },
-    { name: "Analytics", count: 6 },
+    { name: "All Posts", count: 6 },
+    { name: "Founder Story", count: 2 },
+    { name: "Founder Insights", count: 1 },
+    { name: "Business Strategy", count: 1 },
+    { name: "Engineering", count: 1 },
+    { name: "Way of Working", count: 1 },
   ];
 
   const recentPosts = [
-    { title: "Top 10 AI Tools for 2026", date: "May 2026" },
-    { title: "Building for Scale from Day One", date: "May 2026" },
-    { title: "Our Vision for AI Automation", date: "May 2026" },
+    { title: "Why We Started Shichi Tech: Our Founding Story", date: "May 2026" },
+    { title: "The Automation Mindset: Lessons from Building at Scale", date: "May 2026" },
+    { title: "Technology Choices: Building Shichi Tech from Day One", date: "May 2026" },
   ];
 
   return (

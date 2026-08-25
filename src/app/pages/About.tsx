@@ -35,7 +35,7 @@ export function About() {
     {
       icon: Heart,
       title: "Client Success",
-      description: "Your success is our success. We're committed to delivering measurable results.",
+      description: "Your goals drive our decisions. We measure ourselves by the outcomes we create for clients.",
     },
     {
       icon: Users,
@@ -45,12 +45,11 @@ export function About() {
   ];
 
   const timeline = [
-    { year: "May 2026", title: "Shichi Tech Founded", description: "Two visionary founders from Google and Tesla launch Shichi Tech with a mission to democratize AI automation" },
-    { year: "Jun 2026", title: "First Partnerships", description: "Partnering with early adopters to build real-world solutions and prove our expertise" },
-    { year: "Q3 2026", title: "Scaling Team", description: "Expanding to 8-10 specialists in AI, development, and design" },
-    { year: "Q4 2026", title: "Product Suite Launch", description: "Release standardized automation solutions alongside custom services" },
-    { year: "2027", title: "Market Leadership", description: "Establish as the go-to automation partner for innovative businesses" },
-    { year: "2028", title: "Global Reach", description: "Expand services to international markets and enterprise clients" },
+    { year: "May 2026", title: "Shichi Tech Founded", description: "Started in Mumbai with a clear vision — to help businesses put practical AI and software to work" },
+    { year: "Today", title: "Building First Partnerships", description: "Working hands-on with early adopters to deliver real solutions and lasting results" },
+    { year: "Next", title: "Growing the Team", description: "Expanding our engineering and design capabilities as our projects scale" },
+    { year: "Ahead", title: "Standardized Offerings", description: "Introducing ready-to-deploy automation products alongside custom engagements" },
+    { year: "Long Term", title: "Growing With Our Clients", description: "Earning trust project by project and expanding to serve more industries and markets" },
   ];
 
   const technologies = [
@@ -90,10 +89,10 @@ export function About() {
   ];
 
   const stats = [
-    { value: "2", label: "Visionary Founders" },
+    { value: "2", label: "Co-Founders" },
     { value: "4+", label: "Team Members" },
-    { value: "30+", label: "Years Combined Experience" },
-    { value: "100%", label: "Client Focus" },
+    { value: "2026", label: "Founded in Mumbai" },
+    { value: "Direct", label: "Founder-Led Projects" },
   ];
 
   return (
@@ -145,8 +144,9 @@ export function About() {
             </h1>
 
             <p className="text-xl text-[#94A3B8] leading-relaxed">
-              We're a team of innovators, engineers, and strategists dedicated to transforming
-              businesses through cutting-edge AI automation and intelligent systems.
+              Shichi Tech is a Mumbai-based technology startup focused on creating practical digital
+              solutions for modern businesses. We combine technology, design, and problem-solving to
+              help organizations build stronger digital experiences and turn ideas into working products.
             </p>
           </motion.div>
         </div>
@@ -190,9 +190,9 @@ export function About() {
                 </div>
                 <h2 className="text-3xl font-bold text-[#F8FAFC] mb-4">Our Mission</h2>
                 <p className="text-lg text-[#94A3B8] leading-relaxed">
-                  To empower businesses worldwide with intelligent automation solutions that drive
-                  growth, efficiency, and innovation. We believe every business deserves access to
-                  enterprise-grade AI technology that scales with their ambitions.
+                  To help businesses harness practical technology — automation, web platforms, and
+                  custom software — that drives efficiency and growth. We believe every business
+                  deserves solutions built around its real needs.
                 </p>
               </Card>
             </motion.div>
@@ -208,9 +208,9 @@ export function About() {
                 </div>
                 <h2 className="text-3xl font-bold text-[#F8FAFC] mb-4">Our Vision</h2>
                 <p className="text-lg text-[#94A3B8] leading-relaxed">
-                  To become the world's most trusted AI automation partner, revolutionizing how
-                  businesses operate through intelligent, scalable, and ethical technology solutions.
-                  We envision a future where every business can leverage AI to reach its full potential.
+                  To grow into a trusted technology partner for businesses across India and
+                  beyond — known for quality, honesty, and long-term relationships. We envision a
+                  future where every business can put modern technology to work.
                 </p>
               </Card>
             </motion.div>
@@ -241,23 +241,23 @@ export function About() {
           <div className="grid md:grid-cols-2 gap-8">
             {[
               {
-                title: "Proven Track Record",
-                description: "500+ successful projects across multiple industries with measurable ROI",
+                title: "Founder-Led Projects",
+                description: "Every engagement is guided directly by our founders — with senior involvement from day one",
                 icon: Award,
               },
               {
                 title: "Expert Team",
-                description: "World-class engineers, AI specialists, and strategists from top tech companies",
+                description: "Engineers and problem-solvers who have worked at leading technology companies",
                 icon: Users,
               },
               {
-                title: "Cutting-Edge Technology",
-                description: "We use the latest AI models and technologies to deliver superior results",
+                title: "Agile & Responsive",
+                description: "A lean team that adapts quickly, communicates clearly, and moves fast without cutting corners",
                 icon: Zap,
               },
               {
                 title: "Scalable Solutions",
-                description: "Systems designed to grow with your business, from startup to enterprise",
+                description: "Systems designed to grow with your business, from first release onward",
                 icon: TrendingUp,
               },
             ].map((item, index) => {
@@ -351,7 +351,7 @@ export function About() {
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8]">
-              Milestones that shaped Shichi Tech
+              Where we started — and where we're headed
             </p>
           </motion.div>
 
@@ -400,7 +400,7 @@ export function About() {
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              Experienced leaders driving innovation and excellence
+              The people behind Shichi Tech
             </p>
           </motion.div>
 
@@ -452,11 +452,11 @@ export function About() {
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
               Technologies We{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Master
+                Use
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              Cutting-edge tools and platforms powering our solutions
+              Modern, proven tools and platforms powering our solutions
             </p>
           </motion.div>
 
@@ -496,13 +496,14 @@ export function About() {
 
               <div className="relative z-10">
                 <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-                  Ready to Work with{" "}
+                  Let's Build Something{" "}
                   <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                    Innovators?
+                    Meaningful
                   </span>
                 </h2>
                 <p className="text-xl text-[#94A3B8] mb-8 max-w-2xl mx-auto">
-                  Join hundreds of businesses transforming their operations with Shichi Tech
+                  Whether you're launching something new or improving an existing digital product,
+                  we'd love to hear what you want to build.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link to="/contact">
@@ -510,7 +511,7 @@ export function About() {
                       size="lg"
                       className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] text-[#020617] hover:shadow-[0_0_40px_rgba(0,217,255,0.6)] transition-all duration-300 text-lg px-8"
                     >
-                      Get Started Today
+                      Start a Conversation
                       <ArrowRight className="ml-2 w-5 h-5" />
                     </Button>
                   </Link>
@@ -520,7 +521,7 @@ export function About() {
                       variant="outline"
                       className="border-[#00D9FF] text-[#00D9FF] hover:bg-[#00D9FF]/10 text-lg px-8"
                     >
-                      View Case Studies
+                      See Partnership Options
                     </Button>
                   </Link>
                 </div>

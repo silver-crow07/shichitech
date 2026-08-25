@@ -22,14 +22,14 @@ export function CaseStudies() {
   const featuredCase = {
     client: "Be Our First Success Story",
     industry: "Any Industry",
-    description: "We are just getting started, and we want to build our legacy with early adopters who share our vision. This could be your company.",
-    challenge: "Looking for partners who want to transform their business with cutting-edge automation at special launch pricing.",
-    solution: "Our experienced founders will work directly with you to design and implement a custom solution tailored to your unique needs.",
+    description: "We're just getting started, and we want to build our reputation on successful early partnerships. This could be your company.",
+    challenge: "We're onboarding a limited number of early partners who want to modernize operations with automation and technology — at special pilot pricing.",
+    solution: "Our founders work directly with you to scope, design, and deliver a solution tailored to your business needs.",
     results: [
-      { metric: "TBD", label: "Your Growth Story" },
-      { metric: "Real", label: "Impact & Results" },
-      { metric: "Direct", label: "Team Access" },
-      { metric: "Flexible", label: "Pricing & Terms" },
+      { metric: "Pilot", label: "Partner Pricing" },
+      { metric: "Direct", label: "Founder Access" },
+      { metric: "Custom", label: "Scope & Timeline" },
+      { metric: "Long-Term", label: "Partnership Focus" },
     ],
     features: [
       "Custom solution architecture",
@@ -46,7 +46,7 @@ export function CaseStudies() {
       client: "Early Adopter Opportunity",
       industry: "E-commerce & Retail",
       icon: ShoppingCart,
-      description: "Launch your automation journey with our founders. Special pilot pricing for the first 3 projects.",
+      description: "Launch your automation journey with our founders. Special pilot pricing for our first partners.",
       metrics: [
         { value: "Custom", label: "Pricing" },
         { value: "Direct", label: "Founder Access" },
@@ -56,7 +56,7 @@ export function CaseStudies() {
       client: "Partnership Program",
       industry: "All Industries",
       icon: Heart,
-      description: "Become part of our founding client network. Build together as we scale.",
+      description: "Become part of our founding partner network. Build together as we grow.",
       metrics: [
         { value: "Collaborative", label: "Approach" },
         { value: "Mutual", label: "Success" },
@@ -66,7 +66,7 @@ export function CaseStudies() {
       client: "Innovation Labs",
       industry: "Technology & Startups",
       icon: Code,
-      description: "Work with our team on cutting-edge solutions. Shape the future of automation.",
+      description: "Work with our team on forward-looking solutions and bring new ideas to life.",
       metrics: [
         { value: "Innovative", label: "Solutions" },
         { value: "Forward", label: "Thinking" },
@@ -76,10 +76,10 @@ export function CaseStudies() {
       client: "Custom Solutions",
       industry: "Enterprise & Finance",
       icon: Building,
-      description: "Tailored automation built specifically for your business needs.",
+      description: "Tailored technology built specifically for your business workflows and goals.",
       metrics: [
         { value: "Dedicated", label: "Team" },
-        { value: "Long-term", label: "Partnership" },
+        { value: "Long-Term", label: "Partnership" },
       ],
     },
   ];
@@ -131,19 +131,20 @@ export function CaseStudies() {
           >
             <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-[#071426] border border-[#00D9FF]/20 mb-6">
               <Sparkles className="w-4 h-4 text-[#00D9FF]" />
-              <span className="text-sm text-[#00D9FF]">Success Stories</span>
+              <span className="text-sm text-[#00D9FF]">Partnerships</span>
             </div>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
-              Real Results from{" "}
+              Building Our{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Real Businesses
+                First Success Stories
               </span>
             </h1>
 
             <p className="text-xl text-[#94A3B8] mb-8 max-w-3xl mx-auto leading-relaxed">
-              Discover how we've helped businesses across industries achieve remarkable growth 
-              through AI automation and intelligent systems.
+              Every great technology company starts with its first partnership. We're looking for
+              businesses that want to turn ideas into meaningful digital solutions — and we'll work
+              hard to make those projects a success.
             </p>
           </motion.div>
         </div>
@@ -165,7 +166,7 @@ export function CaseStudies() {
               <div className="relative z-10 p-8 lg:p-12">
                 <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-[#00D9FF]/10 border border-[#00D9FF]/20 mb-6">
                   <Sparkles className="w-4 h-4 text-[#00D9FF]" />
-                  <span className="text-sm text-[#00D9FF]">Featured Case Study</span>
+                  <span className="text-sm text-[#00D9FF]">Featured Opportunity</span>
                 </div>
 
                 <div className="grid lg:grid-cols-2 gap-12">
@@ -180,17 +181,17 @@ export function CaseStudies() {
 
                     <div className="space-y-6 mb-8">
                       <div>
-                        <h3 className="text-lg font-bold text-[#F8FAFC] mb-2">The Challenge</h3>
+                        <h3 className="text-lg font-bold text-[#F8FAFC] mb-2">The Opportunity</h3>
                         <p className="text-[#94A3B8]">{featuredCase.challenge}</p>
                       </div>
                       <div>
-                        <h3 className="text-lg font-bold text-[#F8FAFC] mb-2">Our Solution</h3>
+                        <h3 className="text-lg font-bold text-[#F8FAFC] mb-2">How We Work</h3>
                         <p className="text-[#94A3B8]">{featuredCase.solution}</p>
                       </div>
                     </div>
 
                     <div className="space-y-3 mb-8">
-                      <h3 className="text-lg font-bold text-[#F8FAFC]">Key Features Delivered:</h3>
+                      <h3 className="text-lg font-bold text-[#F8FAFC]">What You Can Expect:</h3>
                       {featuredCase.features.map((feature) => (
                         <div key={feature} className="flex items-center space-x-3">
                           <CheckCircle2 className="w-5 h-5 text-[#00D9FF] flex-shrink-0" />
@@ -208,7 +209,7 @@ export function CaseStudies() {
                   </div>
 
                   <div>
-                    <h3 className="text-2xl font-bold text-[#F8FAFC] mb-6">Results Achieved:</h3>
+                    <h3 className="text-2xl font-bold text-[#F8FAFC] mb-6">What Early Partners Get:</h3>
                     <div className="grid grid-cols-2 gap-6">
                       {featuredCase.results.map((result, index) => (
                         <motion.div
@@ -252,13 +253,13 @@ export function CaseStudies() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-              More{" "}
+              Ways to{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Success Stories
+                Partner With Us
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              Transforming businesses across industries
+              Flexible options for becoming one of our first partners
             </p>
           </motion.div>
 
@@ -302,7 +303,7 @@ export function CaseStudies() {
                         to="/contact"
                         className="inline-flex items-center text-[#00D9FF] hover:text-[#00F5C3] transition-colors"
                       >
-                        Read Full Story
+                        Start a Conversation
                         <ArrowRight className="w-4 h-4 ml-1" />
                       </Link>
                     </div>
@@ -326,11 +327,11 @@ export function CaseStudies() {
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
               Industries We{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Serve
+                Work With
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              Delivering results across multiple sectors
+              Bringing automation and digital solutions to diverse business sectors
             </p>
           </motion.div>
 
@@ -374,8 +375,8 @@ export function CaseStudies() {
                   </span>
                 </h2>
                 <p className="text-xl text-[#94A3B8] mb-8 max-w-2xl mx-auto">
-                  Let's discuss how we can help you achieve similar results with AI automation 
-                  and intelligent systems.
+                  Let's discuss how AI automation and intelligent systems can move your business
+                  forward — starting with a free consultation.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link to="/contact">

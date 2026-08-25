@@ -14,9 +14,7 @@ import {
   Calendar,
   Code,
   ChevronRight,
-  Star,
   CheckCircle2,
-  Play,
 } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Card } from "../components/ui/card";
@@ -24,10 +22,10 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "..
 
 export function Home() {
   const stats = [
-    { value: "Launched", label: "May 2026" },
-    { value: "4+", label: "Expert Team" },
-    { value: "30+yrs", label: "Combined Experience" },
-    { value: "100%", label: "Commitment" },
+    { value: "Mumbai", label: "Maharashtra, India" },
+    { value: "2026", label: "Founded in Mumbai" },
+    { value: "AI + Web", label: "Solution Focus" },
+    { value: "Direct", label: "Founder Involvement" },
   ];
 
   const services = [
@@ -65,96 +63,93 @@ export function Home() {
 
   const whyChooseUs = [
     {
+      icon: TrendingUp,
+      title: "Business-Focused Approach",
+      description: "We start by understanding the business problem before deciding on the technology.",
+    },
+    {
       icon: Zap,
-      title: "Lightning Fast",
-      description: "Rapid development and deployment without compromising quality.",
+      title: "Practical Solutions",
+      description: "We focus on solutions that are useful, maintainable, and aligned with real business requirements.",
     },
     {
       icon: Shield,
-      title: "Enterprise Security",
-      description: "Bank-level security measures to protect your business data.",
-    },
-    {
-      icon: TrendingUp,
-      title: "Scalable Solutions",
-      description: "Systems that grow with your business needs.",
+      title: "Quality First",
+      description: "Every project is approached with attention to usability, performance, reliability, and scalability.",
     },
     {
       icon: Users,
-      title: "Expert Team",
-      description: "Experienced developers and AI specialists at your service.",
+      title: "Agile & Collaborative",
+      description: "As a growing technology company, we work closely with clients and adapt quickly to changing requirements.",
     },
   ];
 
   const process = [
-    { step: "01", title: "Consultation", description: "Understand your business needs and goals" },
-    { step: "02", title: "Strategy", description: "Design a tailored automation strategy" },
-    { step: "03", title: "Development", description: "Build and integrate cutting-edge solutions" },
-    { step: "04", title: "Launch & Scale", description: "Deploy and optimize for growth" },
+    { step: "01", title: "Understand", description: "We learn about your business, goals, users, and challenges" },
+    { step: "02", title: "Plan", description: "We define the right solution, technology approach, scope, and roadmap" },
+    { step: "03", title: "Build", description: "We develop your solution with a focus on quality, usability, and performance" },
+    { step: "04", title: "Launch & Support", description: "We bring your solution live and provide ongoing support when required" },
   ];
 
   const caseStudies = [
     {
-      client: "Seeking Early Adopters",
-      industry: "All Industries Welcome",
-      result: "Pilot Pricing Available",
+      client: "Early Adopter Program",
+      industry: "Limited Spots Available",
+      result: "Special Pilot Pricing",
       image: "partnership opportunity",
     },
     {
-      client: "Innovation Partners",
-      industry: "Co-create Solutions",
-      result: "Special Launch Rates",
+      client: "Co-Built Solutions",
+      industry: "All Industries Welcome",
+      result: "Direct Founder Access",
       image: "startup partnership",
     },
     {
       client: "Your Success Story",
-      industry: "Be Our First Case",
+      industry: "Be Our First Case Study",
       result: "Dedicated Team Support",
       image: "your business here",
     },
   ];
 
-  const testimonials = [
+  const principles = [
     {
       name: "Ganesh Budharapu",
       company: "Co-Founder & CEO",
-      text: "We founded Shichi Tech to solve real business problems with AI. We are passionate about building solutions that create lasting impact.",
-      rating: 5,
+      text: "We founded Shichi Tech to solve real business problems with technology. We are passionate about building solutions that create lasting impact.",
     },
     {
       name: "Shubham Chaudhary",
       company: "Co-Founder & CTO",
-      text: "Having worked at Tesla and other leading companies, we know what excellence looks like. We are building it into Shichi Tech.",
-      rating: 5,
+      text: "Great products come from disciplined engineering. We bring that mindset — attention to detail, reliability, and craft — to every project we take on.",
     },
     {
       name: "Our Mission",
       company: "Empower Every Business",
-      text: "We believe every company deserves access to enterprise-grade AI. We are committed to making that happen.",
-      rating: 5,
+      text: "We believe every business deserves practical, well-built technology. We are committed to making that accessible, one partnership at a time.",
     },
   ];
 
   const faqs = [
     {
-      question: "Shichi Tech is brand new - why should I trust you?",
-      answer: "Our founders bring 30+ years of combined experience from Google, Tesla, and leading companies. We are not new to technology - we are new as a company.",
+      question: "Shichi Tech is a young company. Why should I work with you?",
+      answer: "Being new means you get our full attention. Every project is led directly by our founders, with senior involvement from day one — close collaboration that larger agencies rarely offer.",
     },
     {
-      question: "How is pricing structured for startups like yours?",
-      answer: "We offer flexible, customized pricing for early adopters. Many startups work with us on special pilot rates because we value long-term partnerships.",
+      question: "How is pricing structured?",
+      answer: "We offer flexible, project-based pricing shaped around your scope and budget. Early partners benefit from special pilot rates as we build long-term relationships.",
     },
     {
       question: "What kind of support do you provide?",
-      answer: "As a new company, we are deeply invested in our early clients. You get dedicated support, direct access to founders, and flexible timelines.",
+      answer: "You work directly with the people building your product. We maintain clear communication during development and provide ongoing maintenance and support after launch.",
     },
     {
       question: "Do you work with businesses our size?",
-      answer: "Yes! We work with companies of all sizes. Being new, we are especially excited about partnering with fellow startup-stage businesses.",
+      answer: "Yes. We work with startups, SMEs, and established organizations across industries, tailoring our approach to your stage and goals.",
     },
     {
       question: "What makes Shichi Tech different?",
-      answer: "We combine Silicon Valley expertise with a startup mentality - lean, fast, and obsessed with results. We are building a company we would want to work with.",
+      answer: "We combine strong technical capability with genuine investment in every project. As a Mumbai-based technology startup, your success directly shapes ours.",
     },
   ];
 
@@ -209,7 +204,7 @@ export function Home() {
             >
               <div className="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-[#071426] border border-[#00D9FF]/20 mb-6">
                 <Sparkles className="w-4 h-4 text-[#00D9FF]" />
-                <span className="text-sm text-[#00D9FF]">AI-Powered Business Automation</span>
+                <span className="text-sm text-[#00D9FF]">Mumbai-Based Technology Company</span>
               </div>
               
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
@@ -221,8 +216,8 @@ export function Home() {
               </h1>
               
               <p className="text-xl text-[#94A3B8] mb-8 leading-relaxed">
-                Transform your business with cutting-edge AI automation, custom software development, 
-                and intelligent systems designed for exponential growth.
+                Shichi Tech helps businesses turn ideas into reliable digital products — from AI 
+                automation and web applications to custom software built around your goals.
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4">
@@ -231,18 +226,19 @@ export function Home() {
                     size="lg"
                     className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] text-[#020617] hover:shadow-[0_0_40px_rgba(0,217,255,0.6)] transition-all duration-300 text-lg px-8"
                   >
-                    Get Started
+                    Let's Build Together
                     <ArrowRight className="ml-2 w-5 h-5" />
                   </Button>
                 </Link>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="border-[#00D9FF] text-[#00D9FF] hover:bg-[#00D9FF]/10 text-lg px-8"
-                >
-                  <Play className="mr-2 w-5 h-5" />
-                  Watch Demo
-                </Button>
+                <Link to="/services">
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="border-[#00D9FF] text-[#00D9FF] hover:bg-[#00D9FF]/10 text-lg px-8"
+                  >
+                    Explore Our Services
+                  </Button>
+                </Link>
               </div>
             </motion.div>
 
@@ -271,8 +267,8 @@ export function Home() {
                       <TrendingUp className="w-6 h-6 text-[#020617]" />
                     </div>
                     <div>
-                      <div className="text-2xl font-bold text-[#F8FAFC]">+250%</div>
-                      <div className="text-sm text-[#94A3B8]">Revenue Growth</div>
+                      <div className="text-2xl font-bold text-[#F8FAFC]">Business First</div>
+                      <div className="text-sm text-[#94A3B8]">Digital Solutions</div>
                     </div>
                   </div>
                 </motion.div>
@@ -472,8 +468,8 @@ export function Home() {
                 </span>
               </h2>
               <p className="text-xl text-[#94A3B8] mb-8">
-                Our AI-powered automation solutions handle repetitive tasks, analyze data, 
-                and make intelligent decisions 24/7, freeing your team to focus on strategic growth.
+                Our AI-powered automation solutions handle repetitive tasks, analyze data,
+                and keep processes moving around the clock, freeing your team to focus on strategic growth.
               </p>
               <ul className="space-y-4 mb-8">
                 {[
@@ -543,13 +539,13 @@ export function Home() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-              Our Proven{" "}
+              How We{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Process
+                Work
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              From concept to launch in four strategic steps
+              A clear, collaborative process from first conversation to launch
             </p>
           </motion.div>
 
@@ -589,13 +585,14 @@ export function Home() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-              Success{" "}
+              Building Our First{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Stories
+                Partnerships
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              Real results from real businesses
+              Every great technology company starts with its first partnership. We are looking for
+              businesses that want to turn ideas into meaningful digital solutions.
             </p>
           </motion.div>
 
@@ -623,7 +620,7 @@ export function Home() {
                       to="/case-studies"
                       className="inline-flex items-center text-[#00D9FF] hover:text-[#00F5C3] transition-colors"
                     >
-                      View Case Study
+                      Learn More
                       <ChevronRight className="w-4 h-4 ml-1" />
                     </Link>
                   </div>
@@ -638,7 +635,7 @@ export function Home() {
                 variant="outline"
                 className="border-[#00D9FF] text-[#00D9FF] hover:bg-[#00D9FF]/10"
               >
-                View All Case Studies
+                See Partnership Options
                 <ArrowRight className="ml-2 w-5 h-5" />
               </Button>
             </Link>
@@ -646,7 +643,7 @@ export function Home() {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* What Drives Us */}
       <section className="relative py-20 px-4 sm:px-6 lg:px-8 bg-[#071426]/30">
         <div className="max-w-7xl mx-auto">
           <motion.div
@@ -656,35 +653,31 @@ export function Home() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-              What Our{" "}
+              What{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Clients Say
+                Drives Us
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8] max-w-3xl mx-auto">
-              Trusted by businesses worldwide
+              The principles behind every solution we build
             </p>
           </motion.div>
 
           <div className="grid md:grid-cols-3 gap-6">
-            {testimonials.map((testimonial, index) => (
+            {principles.map((principle, index) => (
               <motion.div
-                key={testimonial.name}
+                key={principle.name}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
               >
                 <Card className="bg-[#071426]/50 backdrop-blur-sm border-[#00D9FF]/20 p-6 h-full">
-                  <div className="flex mb-4">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 text-[#00D9FF] fill-[#00D9FF]" />
-                    ))}
-                  </div>
-                  <p className="text-[#F8FAFC] mb-6 leading-relaxed">"{testimonial.text}"</p>
+                  <Sparkles className="w-6 h-6 text-[#00D9FF] mb-4" />
+                  <p className="text-[#F8FAFC] mb-6 leading-relaxed">"{principle.text}"</p>
                   <div>
-                    <div className="font-bold text-[#F8FAFC]">{testimonial.name}</div>
-                    <div className="text-sm text-[#94A3B8]">{testimonial.company}</div>
+                    <div className="font-bold text-[#F8FAFC]">{principle.name}</div>
+                    <div className="text-sm text-[#94A3B8]">{principle.company}</div>
                   </div>
                 </Card>
               </motion.div>
@@ -754,13 +747,14 @@ export function Home() {
 
               <div className="relative z-10">
                 <h2 className="text-4xl lg:text-5xl font-bold mb-6">
-                  Ready to{" "}
+                  Have an Idea in{" "}
                   <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                    Transform Your Business?
+                    Mind?
                   </span>
                 </h2>
                 <p className="text-xl text-[#94A3B8] mb-8 max-w-2xl mx-auto">
-                  Let's build something extraordinary together. Get started with a free consultation today.
+                  Let's turn it into a digital solution. Whether you're starting something new or 
+                  improving an existing product, let's discuss what you want to build.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link to="/contact">
@@ -768,7 +762,7 @@ export function Home() {
                       size="lg"
                       className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] text-[#020617] hover:shadow-[0_0_40px_rgba(0,217,255,0.6)] transition-all duration-300 text-lg px-8"
                     >
-                      Schedule Free Consultation
+                      Start a Conversation
                       <ArrowRight className="ml-2 w-5 h-5" />
                     </Button>
                   </Link>

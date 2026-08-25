@@ -53,7 +53,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-[#94A3B8] leading-relaxed">
-              Building smarter systems that scale businesses through AI automation and cutting-edge technology.
+              Mumbai-based technology company building digital solutions for modern businesses.
             </p>
             <div className="flex space-x-3">
               {socialLinks.map((social) => {
@@ -147,7 +147,7 @@ export function Footer() {
               <div className="p-2 rounded-lg bg-[#071426] text-[#00D9FF]">
                 <MapPin className="w-5 h-5" />
               </div>
-              <span>Thane, Maharashtra, India</span>
+              <span>Mumbai, Maharashtra, India</span>
             </div>
           </div>
         </div>

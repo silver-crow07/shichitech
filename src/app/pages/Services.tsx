@@ -24,7 +24,7 @@ export function Services() {
     {
       icon: Bot,
       title: "AI Automation",
-      description: "Intelligent automation solutions that transform your business operations and boost productivity exponentially.",
+      description: "Intelligent automation solutions that streamline your business operations and boost productivity.",
       features: [
         "Process automation & optimization",
         "Machine learning integration",
@@ -33,7 +33,7 @@ export function Services() {
         "Computer vision solutions",
         "Custom AI model development",
       ],
-      benefits: "Save 40+ hours per week with intelligent automation",
+      benefits: "Automate repetitive work so your team can focus on growth",
     },
     {
       icon: Globe,
@@ -47,7 +47,7 @@ export function Services() {
         "SEO optimization",
         "Performance optimization",
       ],
-      benefits: "Increase conversions by up to 250%",
+      benefits: "Fast, reliable websites designed to convert visitors into customers",
     },
     {
       icon: Database,
@@ -61,7 +61,7 @@ export function Services() {
         "Contact management",
         "Reporting & forecasting",
       ],
-      benefits: "Close 40% more deals with smart CRM",
+      benefits: "A clearer view of every customer and every opportunity",
     },
     {
       icon: MessageSquare,
@@ -75,7 +75,7 @@ export function Services() {
         "Order management",
         "Analytics & reporting",
       ],
-      benefits: "Handle 10x more customer inquiries",
+      benefits: "Faster, more consistent customer communication",
     },
     {
       icon: LayoutDashboard,
@@ -89,7 +89,7 @@ export function Services() {
         "Multi-source integration",
         "Mobile-responsive design",
       ],
-      benefits: "Make data-driven decisions 5x faster",
+      benefits: "Clear insights for confident, data-driven decisions",
     },
     {
       icon: Calendar,
@@ -103,7 +103,7 @@ export function Services() {
         "Client management",
         "Resource allocation",
       ],
-      benefits: "Reduce no-shows by 70%",
+      benefits: "Smoother scheduling for you and your customers",
     },
   ];
 
@@ -121,7 +121,7 @@ export function Services() {
     {
       icon: Shield,
       title: "Security & Compliance",
-      description: "Enterprise-grade security measures and compliance solutions.",
+      description: "Security-conscious development practices and compliance-aware solution design.",
     },
     {
       icon: TrendingUp,
@@ -180,7 +180,7 @@ export function Services() {
             </div>
 
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
-              Enterprise-Grade{" "}
+              Technology{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
                 Solutions
               </span>
@@ -189,8 +189,8 @@ export function Services() {
             </h1>
 
             <p className="text-xl text-[#94A3B8] mb-8 max-w-3xl mx-auto leading-relaxed">
-              We are a new company with deep expertise. As an early-stage founder ourselves, we understand your challenges. 
-              Flexible pricing and dedicated support for early adopters.
+              Shichi Tech helps startups, SMEs, and growing businesses build reliable digital 
+              solutions — with flexible pricing and direct access to our senior team.
             </p>
 
             <Link to="/contact">
@@ -342,8 +342,8 @@ export function Services() {
                   </span>
                 </h2>
                 <p className="text-xl text-[#94A3B8] mb-8 max-w-2xl mx-auto">
-                  Schedule a free consultation with our experts. We'll analyze your needs 
-                  and recommend the perfect solution for your business.
+                  Schedule a free consultation with our team. We'll discuss your needs 
+                  and recommend the right approach for your business.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Link to="/contact">
@@ -361,7 +361,7 @@ export function Services() {
                       variant="outline"
                       className="border-[#00D9FF] text-[#00D9FF] hover:bg-[#00D9FF]/10 text-lg px-8"
                     >
-                      View Case Studies
+                      See Partnership Options
                     </Button>
                   </Link>
                 </div>

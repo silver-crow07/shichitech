@@ -44,8 +44,8 @@ export function Contact() {
 
   const offices = [
     {
-      city: "India",
-      address: "Headquarter - New Delhi Region",
+      city: "Mumbai",
+      address: "Mumbai, Maharashtra, India",
       country: "India",
       isHQ: true,
     },
@@ -54,19 +54,19 @@ export function Contact() {
   const faqs = [
     {
       question: "How do I get started with Shichi Tech?",
-      answer: "Simply reach out via email or WhatsApp. We are responsive and ready to discuss your project. For serious partnerships, we can schedule a direct call with our founders.",
+      answer: "Reach out through the form below or email us at shichitech@gmail.com. Tell us what you're working on and we'll set up a conversation with the team.",
     },
     {
       question: "What are your pricing models?",
-      answer: "We offer flexible, project-based pricing customized to your needs. Early adopters get special founding pricing. Reach out to discuss your budget and scope.",
+      answer: "We offer flexible, project-based pricing tailored to your scope and budget. Early partners can take advantage of special pilot rates as we build long-term relationships.",
     },
     {
       question: "Are you taking on new projects?",
-      answer: "Yes! We are actively seeking partnerships with visionary businesses. We are selective about early clients to ensure mutual success.",
+      answer: "Yes — we're actively onboarding new partners. Every project gets close, founder-level attention from day one.",
     },
     {
       question: "What is the typical project timeline?",
-      answer: "Timelines depend on complexity, but we aim for rapid delivery. We discuss this during the consultation phase based on your specific needs.",
+      answer: "Timelines depend on complexity, but we always aim for efficient delivery. We agree on scope and milestones together during the consultation phase.",
     },
   ];
 
@@ -123,13 +123,13 @@ export function Contact() {
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6">
               Let's Build Something{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Extraordinary
+                Together
               </span>
             </h1>
 
             <p className="text-xl text-[#94A3B8] mb-8 max-w-3xl mx-auto leading-relaxed">
-              Ready to transform your business with AI automation? Schedule a free consultation 
-              and let's discuss your project.
+              Have a project, business idea, or digital challenge? Tell us what you're working on
+              and our team will get back to you.
             </p>
           </motion.div>
         </div>
@@ -226,7 +226,7 @@ export function Contact() {
                     <Input
                       id="phone"
                       type="tel"
-                      placeholder="+1 (555) 000-0000"
+                      placeholder="+91 98765 43210"
                       className="bg-[#020617] border-[#00D9FF]/20 text-[#F8FAFC] placeholder:text-[#94A3B8] focus:border-[#00D9FF] focus:ring-[#00D9FF]/20"
                     />
                   </div>
@@ -281,11 +281,11 @@ export function Contact() {
                 <div className="space-y-4">
                   {[
                     "Free initial consultation",
-                    "24/7 support & maintenance",
-                    "Transparent pricing",
-                    "100% satisfaction guarantee",
-                    "Expert team with 15+ years experience",
-                    "Proven track record with 500+ projects",
+                    "Direct access to our founders",
+                    "Transparent, project-based pricing",
+                    "Responsive communication throughout your project",
+                    "Practical solutions aligned with your business goals",
+                    "Long-term partnership mindset",
                   ].map((item) => (
                     <div key={item} className="flex items-start space-x-3">
                       <CheckCircle2 className="w-5 h-5 text-[#00D9FF] flex-shrink-0 mt-0.5" />
@@ -302,7 +302,7 @@ export function Contact() {
                 </div>
                 <h3 className="text-2xl font-bold text-[#F8FAFC] mb-2">Book a Free Consultation</h3>
                 <p className="text-[#94A3B8] mb-6">
-                  Schedule a 30-minute call with our experts to discuss your project
+                  Schedule a call with our founders to discuss your project and goals
                 </p>
                 <Button className="w-full bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] text-[#020617] hover:shadow-[0_0_30px_rgba(0,217,255,0.5)] transition-all duration-300">
                   <Calendar className="mr-2 w-5 h-5" />
@@ -332,7 +332,7 @@ export function Contact() {
                     <span className="text-[#F8FAFC]">Closed</span>
                   </div>
                   <div className="pt-2 border-t border-[#00D9FF]/10 text-sm">
-                    <span className="text-[#00D9FF]">All times in PST</span>
+                    <span className="text-[#00D9FF]">All times in IST</span>
                   </div>
                 </div>
               </Card>
@@ -351,13 +351,13 @@ export function Contact() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-              Our{" "}
+              Where We're{" "}
               <span className="bg-gradient-to-r from-[#00D9FF] to-[#00F5C3] bg-clip-text text-transparent">
-                Global Presence
+                Based
               </span>
             </h2>
             <p className="text-xl text-[#94A3B8]">
-              Offices around the world to serve you better
+              Serving clients from Mumbai, Maharashtra, India
             </p>
           </motion.div>
 
